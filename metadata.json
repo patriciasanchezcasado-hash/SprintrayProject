@@ -1,0 +1,5 @@
+{
+  "name": "Sprintray Project",
+  "description": "Una aplicación para filtrar y encontrar las resinas adecuadas para tu impresora 3D según tus necesidades de proyecto. Selecciona tu impresora y refina tu búsqueda por tipo de resina, color, grosor de capa y post-procesado.",
+  "requestFramePermissions": []
+}
