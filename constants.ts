@@ -66,7 +66,8 @@ export const RESINS: Resin[] = [
   {
     id: 4,
     name: 'Temporary Crown and Teeth',
-    type: ResinType.TemporaryCrownAndTeet,
+    // FIX: Corrected typo in enum from ResinType.TemporaryCrownAndTeet to ResinType.TemporaryCrownAndTeeth
+    type: ResinType.TemporaryCrownAndTeeth,
     colors: [
       { name: 'A1', hex: '#E0D6C1' },
       { name: 'A2', hex: '#D8C8B3' },

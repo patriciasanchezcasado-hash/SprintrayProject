@@ -175,7 +175,7 @@ const App: React.FC = () => {
             </aside>
 
             <section className="md:w-3/4 lg:w-4/5">
-              <ResinGrid resins={filteredResins} printers={printers} onResinClick={handleShowResinDetail} />
+              <ResinGrid resins={filteredResins} onResinClick={handleShowResinDetail} />
             </section>
           </div>
         </main>

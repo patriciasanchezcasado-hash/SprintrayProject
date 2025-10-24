@@ -1,14 +1,13 @@
 import React from 'react';
-import { Resin, Printer } from '../types';
+import { Resin } from '../types';
 import ResinCard from './ResinCard';
 
 interface ResinGridProps {
   resins: Resin[];
-  printers: Printer[];
   onResinClick: (resin: Resin) => void;
 }
 
-const ResinGrid: React.FC<ResinGridProps> = ({ resins, printers, onResinClick }) => {
+const ResinGrid: React.FC<ResinGridProps> = ({ resins, onResinClick }) => {
   if (resins.length === 0) {
     return (
       <div className="flex flex-col items-center justify-center h-96 bg-brand-secondary rounded-lg p-8 text-center">
@@ -24,7 +23,7 @@ const ResinGrid: React.FC<ResinGridProps> = ({ resins, printers, onResinClick })
   return (
     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 xl:grid-cols-3 gap-6">
       {resins.map((resin) => (
-        <ResinCard key={resin.id} resin={resin} printers={printers} onCardClick={onResinClick} />
+        <ResinCard key={resin.id} resin={resin} onCardClick={onResinClick} />
       ))}
     </div>
   );
